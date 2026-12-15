@@ -5,7 +5,6 @@ class Lidly < Formula
   sha256 "c086f7c496f74c4127460d3abe73e904359a96a235c12a55891af8295f9ffd21"
 
   depends_on :macos
-  depends_on xcode: [:build, :clt]
 
   def install
     system "./build.sh", libexec/"lidly.app", opt_libexec/"lidly.app/Contents/MacOS/lidly"
