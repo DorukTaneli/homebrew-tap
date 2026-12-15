@@ -1,8 +1,8 @@
 class Lidly < Formula
   desc "Keep a MacBook awake for remote T3 Code sessions"
   homepage "https://github.com/DorukTaneli/lidly"
-  url "https://github.com/DorukTaneli/lidly/archive/refs/tags/v1.2.tar.gz"
-  sha256 "9bbd3b944b97b233c5f3700abadd475bb557ff12b3b0ad8bda03ee24159cedb1"
+  url "https://github.com/DorukTaneli/lidly/archive/refs/tags/v1.2.1.tar.gz"
+  sha256 "9b3a2a71c9c51e0da92130b2018b6309d87b1813910f6cf9568d76d612a1e4cc"
 
   depends_on :macos
 
